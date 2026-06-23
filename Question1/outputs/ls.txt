@@ -1,0 +1,4 @@
+total 12
+drwxr-xr-x 3 coder coder 6144 Jun 23 08:08 .
+drwxr-xr-x 8 coder coder 6144 Jun 23 08:05 ..
+drwxr-xr-x 2 coder coder 6144 Jun 23 08:09 outputs

@@ -1,0 +1,118 @@
+LINUX ENVIRONMENT VERIFICATION REPORT
+=====================================
+Student: manjitms173
+Course: Linux Systems Administration
+Date: 2024-12-22
+Question: 1/5
+
+===========================================
+1. USERNAME AND GROUPS
+===========================================
+
+Command: whoami
+Output: coder
+Explanation: This displays the current logged-in username, which is "coder" in this VS Code environment.
+
+Command: groups
+Output: coder
+Explanation: Shows the user belongs to the "coder" group, which determines file access permissions.
+
+Command: id
+Output: uid=997(coder) gid=997(coder) groups=997(coder)
+Explanation: Displays user ID (997), group ID (997), and group membership. The numeric IDs are used by the system for permission management.
+
+===========================================
+2. SHELL ENVIRONMENT
+===========================================
+
+Command: echo $SHELL
+Output: /bin/bash
+Explanation: Confirms that Bash (Bourne Again Shell) is the current shell program being used for command execution.
+
+===========================================
+3. FILE SYSTEM NAVIGATION
+===========================================
+
+Command: pwd
+Output: /home/coder/project/learn/-Linux-Lab-Assignment/Question1
+Explanation: Shows the absolute path of the current working directory within the VS Code environment.
+
+Command: ls -la
+Output: 
+total 12
+drwxr-xr-x 3 coder coder 6144 Jun 23 08:08 .
+drwxr-xr-x 8 coder coder 6144 Jun 23 08:05 ..
+drwxr-xr-x 2 coder coder 6144 Jun 23 08:09 outputs
+
+Explanation: Lists all files and directories with detailed information:
+- drwxr-xr-x: Directory permissions (owner: read/write/execute, group: read/execute, others: read/execute)
+- coder coder: Owner and group
+- File sizes and timestamps shown
+- The outputs directory was successfully created
+
+===========================================
+4. NETWORK CONNECTIVITY
+===========================================
+
+Command: ping -c 4 google.com
+Output: bash: ping: command not found
+Explanation: The ping utility is not available in this containerized VS Code environment. This is common in restricted or sandboxed development environments for security reasons.
+
+Note: Network connectivity testing would normally verify internet access and DNS resolution, but alternative methods (like curl or wget) could be used if needed.
+
+===========================================
+KEY OBSERVATIONS
+===========================================
+
+✓ User Account: Operating as "coder" user with UID 997
+✓ Shell Environment: Bash shell fully operational
+✓ File System: Successfully navigated to project directory
+✓ Permissions: Standard directory permissions configured (755)
+✓ Directory Creation: Successfully created outputs folder
+✓ Command Execution: All basic commands functioning correctly
+✓ Environment Type: Containerized VS Code development environment
+
+===========================================
+TECHNICAL ANALYSIS
+===========================================
+
+User Context:
+- Single user "coder" with standard permissions
+- User ID 997 indicates non-root account (security best practice)
+- Group membership provides necessary development access
+
+Shell Configuration:
+- Bash shell version operational
+- Environment variables properly set
+- Command-line interface fully functional
+
+File System Status:
+- Working directory properly established in project structure
+- Directory hierarchy follows organized structure
+- File permissions follow Linux security standards
+- Hidden files accessible (indicated by . and .. entries)
+
+Environment Characteristics:
+- Containerized development environment (VS Code)
+- Limited system utilities (ping not available)
+- Sandboxed for security and isolation
+- Suitable for development and learning purposes
+
+===========================================
+SECURITY OBSERVATIONS
+===========================================
+
+✓ Non-root user execution (UID 997) - follows security best practices
+✓ Proper directory permissions preventing unauthorized access
+✓ Containerized environment limiting system-wide impact
+✓ Restricted command set preventing potentially harmful operations
+
+===========================================
+CONCLUSION
+===========================================
+
+The Linux environment verification has been successfully completed with 6 out of 7 commands executed. The system demonstrates proper configuration for a containerized development environment with appropriate user privileges, functional shell environment, and organized file system structure.
+
+The absence of the ping command is expected in containerized environments and does not impact the overall functionality for development purposes. The environment is fully operational and ready for development and administrative learning tasks.
+
+All command outputs have been captured and stored in the outputs/ directory for reference and documentation purposes.

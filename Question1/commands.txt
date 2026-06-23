@@ -1,0 +1,11 @@
+# Question 1: Linux Environment Verification
+# Commands executed for environment analysis
+
+whoami
+groups
+id
+echo $SHELL
+pwd
+ls -la
+ping -c 4 google.com
+# Note: ping command not available in this environment

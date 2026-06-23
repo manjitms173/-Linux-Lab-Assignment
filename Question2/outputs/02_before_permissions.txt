@@ -1,0 +1,17 @@
+/home/coder/SecureProject:
+total 2
+drwxr-xr-x 2 coder coder 3 Jun 23 08:26 Code
+drwxr-xr-x 2 coder coder 3 Jun 23 08:26 Documents
+drwxr-xr-x 2 coder coder 3 Jun 23 08:26 Reports
+
+/home/coder/SecureProject/Code:
+total 1
+-rw-r--r-- 1 coder coder 48 Jun 23 08:26 app.py
+
+/home/coder/SecureProject/Documents:
+total 1
+-rw-r--r-- 1 coder coder 76 Jun 23 08:26 project_plan.txt
+
+/home/coder/SecureProject/Reports:
+total 1
+-rw-r--r-- 1 coder coder 41 Jun 23 08:26 status_report.txt

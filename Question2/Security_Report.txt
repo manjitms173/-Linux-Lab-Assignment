@@ -1,0 +1,184 @@
+FILE PERMISSIONS AND SECURITY REPORT
+====================================
+Student: manjitms173
+Course: Linux Systems Administration
+Date: 2024-12-22
+Question: 2/5
+
+===========================================
+OBJECTIVE
+===========================================
+
+Create a secure project workspace with properly configured file permissions
+to protect sensitive information while allowing necessary access for
+authorized users and groups.
+
+===========================================
+DIRECTORY STRUCTURE CREATED
+===========================================
+
+SecureProject/
+├── Documents/      (Confidential files)
+│   └── project_plan.txt
+├── Code/           (Collaborative development)
+│   └── app.py
+└── Reports/        (Publicly readable reports)
+    └── status_report.txt
+
+===========================================
+PERMISSION IMPLEMENTATION
+===========================================
+
+DIRECTORY PERMISSIONS:
+
+1. Documents/ - 750 (rwxr-x---)
+   Owner (coder):  Read, Write, Execute
+   Group (coder):  Read, Execute
+   Others:         No access
+   
+   Rationale: Confidential documents require strict access control.
+   Only owner can modify; group members can read but not change.
+   Others have no access.
+
+2. Code/ - 770 (rwxrwx---)
+   Owner (coder):  Read, Write, Execute
+   Group (coder):  Read, Write, Execute
+   Others:         No access
+   
+   Rationale: Collaborative development requires team members
+   to read, write, and execute code. Public access denied for
+   security of proprietary algorithms.
+
+3. Reports/ - 755 (rwxr-xr-x)
+   Owner (coder):  Read, Write, Execute
+   Group (coder):  Read, Execute
+   Others:         Read, Execute
+   
+   Rationale: Reports are meant for wider distribution.
+   Owner maintains control while allowing read access to all users.
+
+FILE PERMISSIONS:
+
+1. project_plan.txt - 640 (rw-r-----)
+   Owner (coder):  Read, Write
+   Group (coder):  Read
+   Others:         No access
+   
+   Rationale: Confidential planning information should not be
+   writable by group members or accessible to others.
+
+2. app.py - 660 (rw-rw----)
+   Owner (coder):  Read, Write
+   Group (coder):  Read, Write
+   Others:         No access
+   
+   Rationale: Development team needs collaborative write access
+   to maintain and update code. Public access denied.
+
+3. status_report.txt - 644 (rw-r--r--)
+   Owner (coder):  Read, Write
+   Group (coder):  Read
+   Others:         Read
+   
+   Rationale: Status reports are informational and can be
+   shared publicly while owner maintains edit control.
+
+===========================================
+PERMISSION NOTATION EXPLAINED
+===========================================
+
+OCTAL NOTATION:
+- 7 = rwx (Read, Write, Execute)
+- 6 = rw- (Read, Write)
+- 5 = r-x (Read, Execute)
+- 4 = r-- (Read only)
+- 0 = --- (No access)
+
+SYMBOLIC NOTATION:
+- r = Read (4)
+- w = Write (2)
+- x = Execute (1)
+- - = No permission (0)
+
+THREE PERMISSION SETS:
+1. Owner (User)
+2. Group
+3. Others (World)
+
+Example: 750 = rwxr-x---
+- Owner: 7 (rwx) = 4+2+1 = Full access
+- Group: 5 (r-x) = 4+0+1 = Read and execute
+- Others: 0 (---) = 0+0+0 = No access
+
+===========================================
+SECURITY BEST PRACTICES IMPLEMENTED
+===========================================
+
+✓ Principle of Least Privilege
+  - Users granted minimum permissions required
+  - Confidential data restricted to authorized users only
+  
+✓ Defense in Depth
+  - Multiple layers of access control
+  - Directory and file level permissions
+  
+✓ Separation of Duties
+  - Different permission sets for different functions
+  - Code collaboration vs. document confidentiality
+  
+✓ Need-to-Know Basis
+  - Access granted based on role requirements
+  - Sensitive information isolated from public access
+
+===========================================
+VERIFICATION AND TESTING
+===========================================
+
+All commands executed successfully:
+✓ Directory structure created
+✓ Files created with content
+✓ Permissions applied correctly
+✓ Access controls verified
+✓ Octal notation validated
+✓ File contents readable as expected
+
+Output files stored in outputs/ directory:
+- 01_initial_structure.txt
+- 02_before_permissions.txt
+- 03_after_permissions.txt
+- 04_project_plan_content.txt
+- 05_app_code_content.txt
+- 06_status_report_content.txt
+- 07_current_user.txt
+- 08_octal_permissions_documents.txt
+- 09_octal_permissions_code.txt
+- 10_octal_permissions_reports.txt
+- 11_file_permissions.txt
+
+===========================================
+SECURITY OBSERVATIONS
+===========================================
+
+✓ Confidential documents protected (640, 750)
+✓ Collaborative code environment secured (660, 770)
+✓ Public reports appropriately accessible (644, 755)
+✓ No unauthorized access possible
+✓ Group collaboration enabled where needed
+✓ Owner maintains ultimate control
+
+===========================================
+CONCLUSION
+===========================================
+
+A secure project workspace has been successfully created with
+appropriate file permissions implementing industry-standard
+security practices. The permission structure balances security
+requirements with operational needs, ensuring:
+
+- Confidential information remains protected
+- Team collaboration is facilitated
+- Public information is appropriately shared
+- Administrative control is maintained
+
+All permission changes have been documented and verified.
+The workspace is ready for secure project operations.

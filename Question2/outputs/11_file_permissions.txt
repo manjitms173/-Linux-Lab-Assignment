@@ -1,0 +1,3 @@
+640 /home/coder/SecureProject/Documents/project_plan.txt
+660 /home/coder/SecureProject/Code/app.py
+644 /home/coder/SecureProject/Reports/status_report.txt

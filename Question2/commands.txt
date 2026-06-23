@@ -1,0 +1,45 @@
+# Question 2: File Permissions and Security
+# Commands executed for secure workspace creation
+
+# Create directory structure
+mkdir -p ~/SecureProject/{Documents,Code,Reports}
+ls -lR ~/SecureProject
+
+# Create files
+touch ~/SecureProject/Documents/project_plan.txt
+touch ~/SecureProject/Code/app.py
+touch ~/SecureProject/Reports/status_report.txt
+
+# Add content to files
+echo "Project Plan: Confidential information about project timeline and resources" > ~/SecureProject/Documents/project_plan.txt
+echo "# Main Application Code - Proprietary Algorithm" > ~/SecureProject/Code/app.py
+echo "Weekly Status Report - Internal Use Only" > ~/SecureProject/Reports/status_report.txt
+
+# Check initial permissions
+ls -lR ~/SecureProject
+
+# Apply directory permissions
+chmod 750 ~/SecureProject/Documents  # rwxr-x--- Owner: full, Group: read/execute, Others: none
+chmod 770 ~/SecureProject/Code       # rwxrwx--- Owner: full, Group: full, Others: none
+chmod 755 ~/SecureProject/Reports    # rwxr-xr-x Owner: full, Group: read/execute, Others: read/execute
+
+# Apply file permissions
+chmod 640 ~/SecureProject/Documents/project_plan.txt  # rw-r----- Owner: read/write, Group: read, Others: none
+chmod 660 ~/SecureProject/Code/app.py                 # rw-rw---- Owner: read/write, Group: read/write, Others: none
+chmod 644 ~/SecureProject/Reports/status_report.txt   # rw-r--r-- Owner: read/write, Group: read, Others: read
+
+# Verify changes
+ls -lR ~/SecureProject
+
+# Check octal permissions
+stat -c '%a %n' ~/SecureProject/Documents
+stat -c '%a %n' ~/SecureProject/Code
+stat -c '%a %n' ~/SecureProject/Reports
+stat -c '%a %n' ~/SecureProject/Documents/project_plan.txt
+stat -c '%a %n' ~/SecureProject/Code/app.py
+stat -c '%a %n' ~/SecureProject/Reports/status_report.txt
+
+# Verify file access
+cat ~/SecureProject/Documents/project_plan.txt
+cat ~/SecureProject/Code/app.py
+cat ~/SecureProject/Reports/status_report.txt

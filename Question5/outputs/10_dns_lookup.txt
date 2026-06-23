@@ -1,0 +1,6 @@
+DNS Lookup Tests:
+bash: nslookup: command not found
+nslookup not available
+
+bash: host: command not found
+host command not available

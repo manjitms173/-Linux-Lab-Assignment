@@ -1,0 +1,36 @@
+===========================================
+NETWORK CONFIGURATION AND DIAGNOSTICS REPORT
+===========================================
+Generated: Tue 23 Jun 2026 09:17:16 AM UTC
+Hostname: edcf66d3c1ca
+
+1. NETWORK INTERFACES:
+---------------------
+1: lo: <LOOPBACK,UP,LOWER_UP> mtu 65536 qdisc noqueue state UNKNOWN group default qlen 1000
+    inet 127.0.0.1/8 scope host lo
+2: eth0@if48508: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc noqueue state UP group default 
+    inet 172.18.0.43/16 brd 172.18.255.255 scope global eth0
+
+2. DEFAULT GATEWAY:
+------------------
+default via 172.18.0.1 dev eth0 
+
+3. DNS SERVERS:
+--------------
+nameserver 127.0.0.11
+# Overrides: [nameservers options]
+
+4. CONNECTIVITY STATUS:
+----------------------
+✗ Internet connectivity: FAILED
+✗ DNS resolution: FAILED
+
+5. ACTIVE CONNECTIONS:
+---------------------
+Total connections: 0
+Established: 0
+
+6. LISTENING SERVICES:
+---------------------
+
+Report complete!

@@ -1,0 +1,14 @@
+Listening TCP Ports:
+LISTEN    0         1024               0.0.0.0:9001             0.0.0.0:*                                                                                       
+LISTEN    0         511                0.0.0.0:80               0.0.0.0:*                                                                                       
+LISTEN    0         511                0.0.0.0:8080             0.0.0.0:*                                                                                       
+LISTEN    0         511                0.0.0.0:7000             0.0.0.0:*        users:(("node",pid=152,fd=19))                                                 
+LISTEN    0         4096            127.0.0.11:36125            0.0.0.0:*                                                                                       
+LISTEN    0         151                      *:3306                   *:*        users:(("mysqld",pid=10,fd=29))                                                
+LISTEN    0         511                   [::]:80                  [::]:*                                                                                       
+LISTEN    0         511                   [::]:8080                [::]:*                                                                                       
+LISTEN    0         70                       *:33060                  *:*        users:(("mysqld",pid=10,fd=27))                                                
+
+Listening UDP Ports:
+State   Recv-Q   Send-Q     Local Address:Port      Peer Address:Port  Process  
+UNCONN  0        0             127.0.0.11:34409          0.0.0.0:*              

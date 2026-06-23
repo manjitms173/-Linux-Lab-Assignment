@@ -1,0 +1,30 @@
+# Question 5: Network Configuration and Troubleshooting
+# Commands used for network analysis and diagnostics
+
+# Network Interface Information:
+ip addr show
+ifconfig
+
+# Routing Information:
+ip route show
+route -n
+
+# DNS Configuration:
+cat /etc/resolv.conf
+nslookup google.com
+host google.com
+
+# Connectivity Testing:
+ping -c 4 google.com
+ping -c 4 8.8.8.8
+traceroute google.com
+
+# Port and Connection Analysis:
+netstat -tuln    # Active connections
+netstat -tlnp    # Listening ports
+ss -tuln         # Socket statistics
+arp -a           # ARP table
+
+# Network Statistics:
+ip -s link       # Interface statistics
+netstat -i       # Interface stats

@@ -1,0 +1,3 @@
+Traceroute to google.com (max 5 hops):
+bash: traceroute: command not found
+traceroute not available

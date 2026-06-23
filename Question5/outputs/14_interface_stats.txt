@@ -1,0 +1,13 @@
+Network Interface Statistics:
+1: lo: <LOOPBACK,UP,LOWER_UP> mtu 65536 qdisc noqueue state UNKNOWN mode DEFAULT group default qlen 1000
+    link/loopback 00:00:00:00:00:00 brd 00:00:00:00:00:00
+    RX: bytes  packets  errors  dropped overrun mcast   
+    26188126   38574    0       0       0       0       
+    TX: bytes  packets  errors  dropped carrier collsns 
+    26188126   38574    0       0       0       0       
+2: eth0@if48508: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc noqueue state UP mode DEFAULT group default 
+    link/ether 6e:d1:60:b7:cb:6e brd ff:ff:ff:ff:ff:ff link-netnsid 0
+    RX: bytes  packets  errors  dropped overrun mcast   
+    5257796    24490    0       68      0       0       
+    TX: bytes  packets  errors  dropped carrier collsns 
+    22121429   18868    0       0       0       0       

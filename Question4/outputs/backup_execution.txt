@@ -1,0 +1,21 @@
+[2026-06-23 09:06:06] === Backup Process Started ===
+[2026-06-23 09:06:06] Backup Directory: /home/coder/backups
+[2026-06-23 09:06:06] Starting backup of /home/coder/SecureProject
+[2026-06-23 09:06:06] SUCCESS: Backup created - SecureProject_backup_20260623_090606.tar.gz (Size: 512)
+[2026-06-23 09:06:06] Starting backup of /home/coder/project
+[2026-06-23 09:06:06] SUCCESS: Backup created - project_backup_20260623_090606.tar.gz (Size: 512)
+[2026-06-23 09:06:06] === Backup Process Completed ===
+[2026-06-23 09:06:06] Total successful backups: 2
+
+Backup Summary:
+===============
+Backups created: 2
+Backup location: /home/coder/backups
+Log file: /home/coder/backup_logs/backup_20260623_090606.log
+
+total 56K
+-rw-r--r-- 1 coder coder 340 Jun 23 09:06 backup_index.txt
+-rw-r--r-- 1 coder coder 53K Jun 23 08:58 project_backup_20260623_085830.tar.gz
+-rw-r--r-- 1 coder coder 54K Jun 23 09:06 project_backup_20260623_090606.tar.gz
+-rw-r--r-- 1 coder coder 414 Jun 23 08:58 SecureProject_backup_20260623_085830.tar.gz
+-rw-r--r-- 1 coder coder 414 Jun 23 09:06 SecureProject_backup_20260623_090606.tar.gz

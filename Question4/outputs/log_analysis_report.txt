@@ -1,0 +1,62 @@
+========================================
+LOG ANALYSIS REPORT
+Generated: Tue 23 Jun 2026 09:06:06 AM UTC
+========================================
+
+SYSTEM INFORMATION:
+------------------
+Hostname: edcf66d3c1ca
+Uptime: up 1 week, 5 days, 19 hours, 25 minutes
+Current user: coder
+Current directory: /home/coder/project/learn/-Linux-Lab-Assignment/Question4
+
+BACKUP LOG ANALYSIS:
+-------------------
+Total successful backups: /home/coder/backup_logs/backup_20260623_085830.log:2
+/home/coder/backup_logs/backup_20260623_090606.log:2
+Total failed backups: /home/coder/backup_logs/backup_20260623_085830.log:0
+/home/coder/backup_logs/backup_20260623_090606.log:0
+0
+
+Recent backup activities:
+
+DISK USAGE ANALYSIS:
+-------------------
+Filesystem                                                                                        Size  Used Avail Use% Mounted on
+dockerPool/148f790c0fdc4640bcd1aca4859f26627228b6be025f1e291263b4db189147cd                        13G  3.6G  9.4G  28% /
+tmpfs                                                                                              64M     0   64M   0% /dev
+shm                                                                                                64M     0   64M   0% /dev/shm
+fs-096477e837a108781.efs.us-east-1.amazonaws.com:/workspaces/ydwzwvprcach/volumes/kDebk95l/files  8.0E   30T  8.0E   1% /home/nginx
+fs-096477e837a108781.efs.us-east-1.amazonaws.com:/templates/YqY7eflm/v1/files                     8.0E   30T  8.0E   1% /home/nginx-ro
+dockerPool                                                                                        341G  2.0G  339G   1% /etc/hosts
+fs-096477e837a108781.efs.us-east-1.amazonaws.com:/templates/bgzhvzds/v1/files                     8.0E   30T  8.0E   1% /home/coder/project-ro
+fs-096477e837a108781.efs.us-east-1.amazonaws.com:/templates/pVXRdRuA/v1/files                     8.0E   30T  8.0E   1% /var/lib/mysql-ro
+fs-096477e837a108781.efs.us-east-1.amazonaws.com:/workspaces/ydwzwvprcach/volumes/NfQnryuP/files  8.0E   30T  8.0E   1% /home/coder/coursera
+fs-096477e837a108781.efs.us-east-1.amazonaws.com:/workspaces/ydwzwvprcach/volumes/ZSPskvRN/files  8.0E   30T  8.0E   1% /home/coder/project
+fs-096477e837a108781.efs.us-east-1.amazonaws.com:/workspaces/ydwzwvprcach/volumes/c1Y2WtUr/files  8.0E   30T  8.0E   1% /var/lib/mysql
+fs-096477e837a108781.efs.us-east-1.amazonaws.com:/templates/IL21349G/v1/files                     8.0E   30T  8.0E   1% /home/coder/coursera-ro
+devtmpfs                                                                                          125G     0  125G   0% /dev/tty
+tmpfs                                                                                             125G     0  125G   0% /proc/acpi
+tmpfs                                                                                             125G     0  125G   0% /proc/scsi
+tmpfs                                                                                             125G     0  125G   0% /sys/firmware
+
+Top 5 directories by size:
+846M	/home/coder
+317M	/home/coder/.local/share/code-server
+317M	/home/coder/.local/share
+317M	/home/coder/.local
+238M	/home/coder/.local/share/code-server/extensions
+
+PROCESS ANALYSIS:
+----------------
+Total processes: 51
+
+Top 5 memory-consuming processes:
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+coder         10  0.3  0.1 2091868 345016 ?      Sl   07:51   0:17 mysqld
+coder        231  0.2  0.0 834108 152480 ?       Sl   07:51   0:11 /usr/lib/code-server/lib/node /usr/lib/code-server/vendor/modules/code-oss-dev/out/bootstrap-fork --type=extensionHost
+coder        185  0.1  0.0 927472 51948 ?        Sl   07:51   0:06 /usr/lib/code-server/lib/node /usr/lib/code-server/vendor/modules/code-oss-dev/out/vs/server/fork
+coder        196  0.1  0.0 894664 35688 ?        Sl   07:51   0:06 /usr/lib/code-server/lib/node /usr/lib/code-server/vendor/modules/code-oss-dev/out/bootstrap-fork --type=ptyHost
+coder        152  0.0  0.0 767956 34896 ?        Sl   07:51   0:00 /usr/lib/code-server/lib/node /usr/lib/code-server --config /tmp/config/code-server/config.yaml --port 7000
+
+========================================

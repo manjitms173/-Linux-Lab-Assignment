@@ -1,0 +1,11 @@
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+coder         10  0.3  0.1 2091868 345016 ?      Sl   07:51   0:10 mysqld
+coder        231  0.2  0.0 831932 150832 ?       Rl   07:51   0:07 /usr/lib/code-server/lib/node /usr/lib/code-server/vendor/modules/code-oss-dev/out/bootstrap-fork --type=extensionHost
+coder        185  0.1  0.0 925972 49132 ?        Sl   07:51   0:04 /usr/lib/code-server/lib/node /usr/lib/code-server/vendor/modules/code-oss-dev/out/vs/server/fork
+coder        196  0.1  0.0 894504 36424 ?        Sl   07:51   0:04 /usr/lib/code-server/lib/node /usr/lib/code-server/vendor/modules/code-oss-dev/out/bootstrap-fork --type=ptyHost
+root           1  0.0  0.0   2368   256 ?        Ss   07:51   0:00 dumb-init -- start.sh
+root           7  0.0  0.0   6900  1280 ?        Ss   07:51   0:00 bash /usr/local/bin/start.sh
+root          84  0.0  0.0  34520 23012 ?        S    07:51   0:00 /usr/bin/python3 /usr/bin/supervisord
+coder         97  0.0  0.0 702032 34724 ?        Sl   07:51   0:00 /usr/lib/code-server/lib/node /usr/lib/code-server --config /tmp/config/code-server/config.yaml --port 7000
+root          98  0.0  0.0  55952  6844 ?        S    07:51   0:00 nginx: master process nginx -g daemon off;
+www-data     111  0.0  0.0  56192  4756 ?        S    07:51   0:00 nginx: worker process

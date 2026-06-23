@@ -1,0 +1,1 @@
+[1]+  1930 Running                 ./test_process.sh > outputs/09_background_process.log 2>&1 &

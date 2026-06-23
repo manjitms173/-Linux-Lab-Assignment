@@ -1,0 +1,17 @@
+Filesystem                                                                                        Size  Used Avail Use% Mounted on
+dockerPool/148f790c0fdc4640bcd1aca4859f26627228b6be025f1e291263b4db189147cd                        13G  3.6G  9.4G  28% /
+tmpfs                                                                                              64M     0   64M   0% /dev
+shm                                                                                                64M     0   64M   0% /dev/shm
+fs-096477e837a108781.efs.us-east-1.amazonaws.com:/workspaces/ydwzwvprcach/volumes/kDebk95l/files  8.0E   30T  8.0E   1% /home/nginx
+fs-096477e837a108781.efs.us-east-1.amazonaws.com:/templates/YqY7eflm/v1/files                     8.0E   30T  8.0E   1% /home/nginx-ro
+dockerPool                                                                                        342G  2.0G  340G   1% /etc/hosts
+fs-096477e837a108781.efs.us-east-1.amazonaws.com:/templates/bgzhvzds/v1/files                     8.0E   30T  8.0E   1% /home/coder/project-ro
+fs-096477e837a108781.efs.us-east-1.amazonaws.com:/templates/pVXRdRuA/v1/files                     8.0E   30T  8.0E   1% /var/lib/mysql-ro
+fs-096477e837a108781.efs.us-east-1.amazonaws.com:/workspaces/ydwzwvprcach/volumes/NfQnryuP/files  8.0E   30T  8.0E   1% /home/coder/coursera
+fs-096477e837a108781.efs.us-east-1.amazonaws.com:/workspaces/ydwzwvprcach/volumes/ZSPskvRN/files  8.0E   30T  8.0E   1% /home/coder/project
+fs-096477e837a108781.efs.us-east-1.amazonaws.com:/workspaces/ydwzwvprcach/volumes/c1Y2WtUr/files  8.0E   30T  8.0E   1% /var/lib/mysql
+fs-096477e837a108781.efs.us-east-1.amazonaws.com:/templates/IL21349G/v1/files                     8.0E   30T  8.0E   1% /home/coder/coursera-ro
+devtmpfs                                                                                          125G     0  125G   0% /dev/tty
+tmpfs                                                                                             125G     0  125G   0% /proc/acpi
+tmpfs                                                                                             125G     0  125G   0% /proc/scsi
+tmpfs                                                                                             125G     0  125G   0% /sys/firmware

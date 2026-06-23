@@ -1,0 +1,47 @@
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root           1  0.0  0.0   2368   256 ?        Ss   07:51   0:00 dumb-init -- start.sh
+root           7  0.0  0.0   6900  1280 ?        Ss   07:51   0:00 bash /usr/local/bin/start.sh
+root          84  0.0  0.0  34520 23012 ?        S    07:51   0:00  \_ /usr/bin/python3 /usr/bin/supervisord
+coder         97  0.0  0.0 702032 34724 ?        Sl   07:51   0:00      \_ /usr/lib/code-server/lib/node /usr/lib/code-server --config /tmp/config/code-server/config.yaml --port 7000
+coder        152  0.0  0.0 767956 34896 ?        Sl   07:51   0:00      |   \_ /usr/lib/code-server/lib/node /usr/lib/code-server --config /tmp/config/code-server/config.yaml --port 7000
+coder        185  0.1  0.0 925972 48876 ?        Sl   07:51   0:04      |       \_ /usr/lib/code-server/lib/node /usr/lib/code-server/vendor/modules/code-oss-dev/out/vs/server/fork
+coder        196  0.1  0.0 894504 36168 ?        Sl   07:51   0:04      |           \_ /usr/lib/code-server/lib/node /usr/lib/code-server/vendor/modules/code-oss-dev/out/bootstrap-fork --type=ptyHost
+coder        243  0.0  0.0   7376  2560 pts/0    Ss   07:51   0:00      |           |   \_ /usr/bin/bash
+coder       1852  0.0  0.0   9048  1792 pts/0    R+   08:37   0:00      |           |       \_ ps auxf
+coder       1853  0.0  0.0   5492  1024 pts/0    D+   08:37   0:00      |           |       \_ tee outputs/02_process_tree.txt
+coder        220  0.0  0.0 877256 26784 ?        Sl   07:51   0:00      |           \_ /usr/lib/code-server/lib/node /usr/lib/code-server/vendor/modules/code-oss-dev/out/bootstrap-fork --type=watcherService
+coder        231  0.2  0.0 831932 150680 ?       Sl   07:51   0:07      |           \_ /usr/lib/code-server/lib/node /usr/lib/code-server/vendor/modules/code-oss-dev/out/bootstrap-fork --type=extensionHost
+root          98  0.0  0.0  55952  6844 ?        S    07:51   0:00      \_ nginx: master process nginx -g daemon off;
+www-data     111  0.0  0.0  56192  4756 ?        S    07:51   0:00          \_ nginx: worker process
+www-data     112  0.0  0.0  56192  4500 ?        S    07:51   0:00          \_ nginx: worker process
+www-data     114  0.0  0.0  56192  4500 ?        S    07:51   0:00          \_ nginx: worker process
+www-data     115  0.0  0.0  56192  4500 ?        S    07:51   0:00          \_ nginx: worker process
+www-data     116  0.0  0.0  56192  4500 ?        S    07:51   0:00          \_ nginx: worker process
+www-data     117  0.0  0.0  56192  4500 ?        S    07:51   0:00          \_ nginx: worker process
+www-data     118  0.0  0.0  56192  4500 ?        S    07:51   0:00          \_ nginx: worker process
+www-data     119  0.0  0.0  56192  4500 ?        S    07:51   0:00          \_ nginx: worker process
+www-data     120  0.0  0.0  56192  4500 ?        S    07:51   0:00          \_ nginx: worker process
+www-data     121  0.0  0.0  56192  4500 ?        S    07:51   0:00          \_ nginx: worker process
+www-data     122  0.0  0.0  56192  4500 ?        S    07:51   0:00          \_ nginx: worker process
+www-data     123  0.0  0.0  56192  4500 ?        S    07:51   0:00          \_ nginx: worker process
+www-data     124  0.0  0.0  56192  4500 ?        S    07:51   0:00          \_ nginx: worker process
+www-data     125  0.0  0.0  56192  4500 ?        S    07:51   0:00          \_ nginx: worker process
+www-data     126  0.0  0.0  56192  4500 ?        S    07:51   0:00          \_ nginx: worker process
+www-data     127  0.0  0.0  56192  4500 ?        S    07:51   0:00          \_ nginx: worker process
+www-data     128  0.0  0.0  56192  4500 ?        S    07:51   0:00          \_ nginx: worker process
+www-data     129  0.0  0.0  56192  4500 ?        S    07:51   0:00          \_ nginx: worker process
+www-data     130  0.0  0.0  56192  4500 ?        S    07:51   0:00          \_ nginx: worker process
+www-data     131  0.0  0.0  56192  4500 ?        S    07:51   0:00          \_ nginx: worker process
+www-data     132  0.0  0.0  56192  4500 ?        S    07:51   0:00          \_ nginx: worker process
+www-data     133  0.0  0.0  56192  4500 ?        S    07:51   0:00          \_ nginx: worker process
+www-data     134  0.0  0.0  56192  4500 ?        S    07:51   0:00          \_ nginx: worker process
+www-data     135  0.0  0.0  56192  4500 ?        S    07:51   0:00          \_ nginx: worker process
+www-data     136  0.0  0.0  56192  4500 ?        S    07:51   0:00          \_ nginx: worker process
+www-data     137  0.0  0.0  56192  4500 ?        S    07:51   0:00          \_ nginx: worker process
+www-data     138  0.0  0.0  56192  4500 ?        S    07:51   0:00          \_ nginx: worker process
+www-data     139  0.0  0.0  56192  4500 ?        S    07:51   0:00          \_ nginx: worker process
+www-data     140  0.0  0.0  56192  4500 ?        S    07:51   0:00          \_ nginx: worker process
+www-data     141  0.0  0.0  56192  4500 ?        S    07:51   0:00          \_ nginx: worker process
+www-data     142  0.0  0.0  56192  4500 ?        S    07:51   0:00          \_ nginx: worker process
+www-data     143  0.0  0.0  56192  4500 ?        S    07:51   0:00          \_ nginx: worker process
+coder         10  0.3  0.1 2091868 345016 ?      Sl   07:51   0:10 mysqld

@@ -1,0 +1,2 @@
+UID          PID    PPID  C STIME TTY          TIME CMD
+coder       1930     243  0 08:38 pts/0    00:00:00 /bin/bash ./test_process.sh

@@ -1,0 +1,52 @@
+# Question 3: Process Management and System Monitoring
+# Commands executed for process and resource monitoring
+
+# View current processes
+ps aux | grep coder
+ps auxf
+ps aux --sort=-%mem | head -11
+ps aux --sort=-%cpu | head -11
+
+# System resource monitoring
+free -h
+df -h
+du -sh ~/project
+uptime
+
+# Create and run background process
+cat > test_process.sh << 'SCRIPT'
+#!/bin/bash
+echo "Background process started at $(date)"
+for i in {1..60}; do
+    echo "Running iteration $i at $(date)"
+    sleep 2
+done
+echo "Background process completed at $(date)"
+SCRIPT
+
+chmod +x test_process.sh
+./test_process.sh > outputs/09_background_process.log 2>&1 &
+BG_PID=$!
+
+# Monitor background process
+ps -p $BG_PID -o pid,ppid,cmd,%cpu,%mem,stat
+ps -f -p $BG_PID
+jobs -l
+
+# Check process priority
+ps -p $BG_PID -o pid,ni,cmd
+
+# Monitor runtime
+ps -p $BG_PID -o pid,ppid,%cpu,%mem,etime,cmd
+jobs
+
+# Terminate process
+kill $BG_PID
+
+# Verify termination
+ps -p $BG_PID
+
+# System summary
+ps aux | wc -l
+ps aux | awk '{print $8}' | sort | uniq -c
+ps aux | awk '{print $1}' | sort | uniq -c

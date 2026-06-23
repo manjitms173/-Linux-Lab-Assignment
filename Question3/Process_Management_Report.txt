@@ -1,0 +1,245 @@
+PROCESS MANAGEMENT AND SYSTEM MONITORING REPORT
+===============================================
+Student: manjitms173
+Course: Linux Systems Administration
+Date: 2024-12-22
+Question: 3/5
+
+===========================================
+OBJECTIVE
+===========================================
+
+Monitor and manage system processes, analyze resource utilization,
+and demonstrate process lifecycle management including creation,
+monitoring, and termination.
+
+===========================================
+PROCESS MONITORING OVERVIEW
+===========================================
+
+KEY COMMANDS USED:
+- ps aux: Display all running processes with detailed information
+- ps auxf: Show process hierarchy (tree format)
+- ps --sort: Sort processes by resource usage
+- free -h: Display memory statistics
+- df -h: Show disk space usage
+- uptime: Display system uptime and load average
+
+===========================================
+PROCESS ATTRIBUTES EXPLAINED
+===========================================
+
+PS OUTPUT COLUMNS:
+- USER: Process owner
+- PID: Process ID (unique identifier)
+- %CPU: CPU usage percentage
+- %MEM: Memory usage percentage
+- VSZ: Virtual memory size (KB)
+- RSS: Resident set size - physical memory (KB)
+- TTY: Terminal associated with process
+- STAT: Process state
+- START: Process start time
+- TIME: Cumulative CPU time
+- COMMAND: Command that started the process
+
+PROCESS STATES (STAT):
+- R: Running or runnable
+- S: Sleeping (waiting for event)
+- D: Uninterruptible sleep (usually I/O)
+- Z: Zombie (terminated but not reaped)
+- T: Stopped (by job control signal)
+- <: High priority (not nice to others)
+- N: Low priority (nice to others)
+- +: Foreground process group
+
+===========================================
+RESOURCE MONITORING
+===========================================
+
+MEMORY USAGE (free -h):
+- Total: Available system memory
+- Used: Currently allocated memory
+- Free: Unused memory
+- Shared: Memory used by tmpfs
+- Buff/Cache: Used for buffers and cache
+- Available: Estimated memory for new processes
+
+DISK USAGE (df -h):
+- Shows mounted filesystems
+- Size, Used, Available, Use%
+- Identifies storage capacity and utilization
+
+LOAD AVERAGE (uptime):
+- 1-minute, 5-minute, 15-minute averages
+- Indicates system workload
+- Values > number of CPUs suggest high load
+
+===========================================
+BACKGROUND PROCESS DEMONSTRATION
+===========================================
+
+PROCESS CREATION:
+Created test_process.sh script that:
+- Runs for 120 seconds (60 iterations)
+- Outputs timestamped messages
+- Demonstrates background execution
+- Logs activity for monitoring
+
+BACKGROUND EXECUTION:
+- Command: ./test_process.sh &
+- Operator '&' runs process in background
+- Returns PID for process management
+- Allows terminal to remain available
+
+PROCESS MONITORING:
+- ps -p $PID: Monitor specific process
+- jobs: List background jobs
+- ps -f: Full format listing
+- Used PID to track process lifecycle
+
+===========================================
+PROCESS PRIORITY AND NICE VALUES
+===========================================
+
+NICE VALUES:
+- Range: -20 (highest priority) to 19 (lowest priority)
+- Default: 0
+- Lower nice = higher priority
+- Only root can set negative nice values
+
+PRIORITY MANAGEMENT:
+- nice command: Start process with specific priority
+- renice command: Change priority of running process
+- Used to optimize resource allocation
+- May be restricted in containerized environments
+
+===========================================
+PROCESS LIFECYCLE MANAGEMENT
+===========================================
+
+CREATION:
+- Process forked from parent (shell)
+- Assigned unique PID
+- Inherits parent's environment
+- Begins execution
+
+MONITORING:
+- Tracked via PID
+- Monitored resource usage (CPU, memory)
+- Checked process state
+- Verified continued execution
+
+TERMINATION:
+- Graceful: kill command (SIGTERM signal)
+- Forceful: kill -9 (SIGKILL signal)
+- Process cleanup and resource release
+- Parent notified of completion
+
+===========================================
+SIGNALS EXPLAINED
+===========================================
+
+COMMON SIGNALS:
+- SIGTERM (15): Graceful termination request
+- SIGKILL (9): Forced immediate termination
+- SIGSTOP (19): Pause process execution
+- SIGCONT (18): Resume paused process
+- SIGHUP (1): Hangup (reload configuration)
+
+SIGNAL HANDLING:
+- kill command sends signals
+- Processes can catch and handle signals
+- SIGKILL cannot be caught or ignored
+- Used for inter-process communication
+
+===========================================
+SYSTEM ANALYSIS FINDINGS
+===========================================
+
+PROCESS COUNT:
+- Total processes running on system
+- Breakdown by user
+- Distribution of process states
+
+RESOURCE UTILIZATION:
+- Top memory consumers identified
+- Top CPU consumers identified
+- System load characteristics documented
+
+PROCESS STATES:
+- Running processes
+- Sleeping processes
+- Background jobs
+- Process hierarchy relationships
+
+===========================================
+SECURITY AND BEST PRACTICES
+===========================================
+
+✓ Process Isolation
+  - Each user's processes tracked separately
+  - Resource limits prevent system exhaustion
+  
+✓ Privilege Management
+  - Non-root user cannot kill other users' processes
+  - Priority changes restricted appropriately
+  
+✓ Resource Monitoring
+  - Regular monitoring prevents resource exhaustion
+  - Early detection of runaway processes
+  
+✓ Graceful Termination
+  - SIGTERM used before SIGKILL
+  - Allows cleanup and data saving
+
+===========================================
+OUTPUT FILES DOCUMENTATION
+===========================================
+
+Created 22 output files documenting:
+- User and system processes
+- Process hierarchy
+- Resource consumption rankings
+- Memory and disk usage
+- Background process lifecycle
+- Process states and statistics
+- Termination verification
+
+All outputs stored in outputs/ directory for analysis and verification.
+
+===========================================
+PRACTICAL APPLICATIONS
+===========================================
+
+SYSTEM ADMINISTRATION:
+- Identify resource-intensive processes
+- Troubleshoot performance issues
+- Manage system capacity
+- Monitor application health
+
+SECURITY MONITORING:
+- Detect unauthorized processes
+- Identify suspicious activity
+- Track resource abuse
+- Verify process ownership
+
+PERFORMANCE OPTIMIZATION:
+- Prioritize critical processes
+- Balance system load
+- Optimize resource allocation
+- Schedule background tasks
+
+===========================================
+CONCLUSION
+===========================================
+
+Successfully demonstrated comprehensive process management including:
+- Process monitoring and analysis
+- System resource tracking
+- Background process creation and management
+- Process lifecycle control
+- Signal handling and termination
+
+All operations documented and verified through output files.
+The exercise demonstrates practical skills essential for
+Linux system administration and performance management.

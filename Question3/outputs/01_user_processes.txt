@@ -1,0 +1,11 @@
+coder         10  0.3  0.1 2091868 345016 ?      Sl   07:51   0:10 mysqld
+coder         97  0.0  0.0 702032 34724 ?        Sl   07:51   0:00 /usr/lib/code-server/lib/node /usr/lib/code-server --config /tmp/config/code-server/config.yaml --port 7000
+coder        152  0.0  0.0 767956 34896 ?        Sl   07:51   0:00 /usr/lib/code-server/lib/node /usr/lib/code-server --config /tmp/config/code-server/config.yaml --port 7000
+coder        185  0.1  0.0 925972 49288 ?        Sl   07:51   0:04 /usr/lib/code-server/lib/node /usr/lib/code-server/vendor/modules/code-oss-dev/out/vs/server/fork
+coder        196  0.1  0.0 894504 36168 ?        Sl   07:51   0:04 /usr/lib/code-server/lib/node /usr/lib/code-server/vendor/modules/code-oss-dev/out/bootstrap-fork --type=ptyHost
+coder        220  0.0  0.0 877256 26784 ?        Sl   07:51   0:00 /usr/lib/code-server/lib/node /usr/lib/code-server/vendor/modules/code-oss-dev/out/bootstrap-fork --type=watcherService
+coder        231  0.2  0.0 831932 150680 ?       Sl   07:51   0:07 /usr/lib/code-server/lib/node /usr/lib/code-server/vendor/modules/code-oss-dev/out/bootstrap-fork --type=extensionHost
+coder        243  0.0  0.0   7376  2560 pts/0    Ss   07:51   0:00 /usr/bin/bash
+coder       1849  0.0  0.0   8896  1792 pts/0    R+   08:37   0:00 ps aux
+coder       1850  0.0  0.0   6440  1280 pts/0    S+   08:37   0:00 grep --color=auto coder
+coder       1851  0.0  0.0   5492   768 pts/0    D+   08:37   0:00 tee outputs/01_user_processes.txt
